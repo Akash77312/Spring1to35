@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="petrolEng" class="in.akash.beans.petrolEngine" />
+
+	<bean id="car" class="in.akash.beans.Car">
+<!--{this is only used for setter for constructor is used to}-->
+		<property name="eng" ref="petrolEng" /> 
+		
+		
+		<!--{ for constructor is used to}
+		<constructor-arg></constructor-arg>-->
+	</bean>
+
+</beans>

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: Lecture-21-Data_JPA-App-1
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: Akash@2003
+    username: root
+    url: jdbc:mysql://localhost:3306/sbms
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
